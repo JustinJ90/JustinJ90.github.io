@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>1:1 코칭 서비스 개발 관점의 MagicSchool 제휴 검토</title>
+<style>
+:root{
+  --ink:#14213d; --muted:#64748b; --soft:#f8f3eb; --paper:#fffdf9; --panel:#ffffff; --line:#e7dfd4;
+  --navy:#14213d; --teal:#0f766e; --teal2:#e3f5f1; --orange:#f97316; --orange2:#fff0e3;
+  --blue:#2563eb; --blue2:#e8efff; --purple:#6d28d9; --purple2:#f0e8ff; --rose:#be123c; --rose2:#ffe7ee; --green:#15803d; --green2:#e9f7ec;
+  --shadow:0 18px 48px rgba(20,33,61,.10); --radius:22px;
+}
+*{box-sizing:border-box} body{margin:0;font-family:"Noto Sans CJK KR","Apple SD Gothic Neo","Malgun Gothic",Arial,sans-serif;background:linear-gradient(180deg,#f3ede3 0,#fffdf9 280px,#fffdf9 100%);color:var(--ink);line-height:1.62;letter-spacing:-.015em}
+a{color:#1d4ed8;text-decoration:none;border-bottom:1px solid rgba(29,78,216,.25)}
+.wrap{max-width:1180px;margin:0 auto;padding:36px 28px 78px}.cover{position:relative;overflow:hidden;border-radius:32px;padding:58px 58px 52px;color:white;background:radial-gradient(circle at 82% 22%,rgba(255,255,255,.22),transparent 18%),linear-gradient(135deg,#14213d 0,#17466c 54%,#0f766e 100%);box-shadow:var(--shadow)}
+.cover:before{content:"";position:absolute;right:-110px;bottom:-120px;width:430px;height:430px;border-radius:50%;border:54px solid rgba(255,255,255,.08)}.cover:after{content:"";position:absolute;left:-90px;top:-90px;width:290px;height:290px;border-radius:50%;background:rgba(249,115,22,.18)}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;padding:7px 13px;border-radius:999px;background:rgba(255,255,255,.14);font-size:14px;margin-bottom:20px}.cover h1{position:relative;margin:0 0 18px;font-size:44px;line-height:1.16;letter-spacing:-.055em;max-width:920px}.subtitle{position:relative;margin:0;max-width:850px;font-size:20px;color:rgba(255,255,255,.88)}.meta{position:relative;margin-top:26px;display:flex;gap:10px;flex-wrap:wrap}.pill{border-radius:999px;padding:8px 13px;border:1px solid rgba(255,255,255,.25);background:rgba(255,255,255,.10);font-size:14px;color:rgba(255,255,255,.92)}
+.toc{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-top:20px}.toc a{display:block;border:1px solid var(--line);background:white;border-radius:16px;padding:14px 15px;color:var(--ink);font-weight:800;box-shadow:0 7px 18px rgba(20,33,61,.045)}
+section{margin-top:34px}.section-title{display:flex;align-items:center;gap:12px;margin:0 0 18px}.num{width:34px;height:34px;border-radius:11px;background:var(--navy);color:#fff;display:inline-flex;align-items:center;justify-content:center;font-weight:900}h2{margin:0;font-size:28px;letter-spacing:-.045em}h3{margin:0 0 10px;font-size:20px;letter-spacing:-.035em}p{margin:0 0 14px}.lead{font-size:20px;line-height:1.55;color:#2b394f}.grid{display:grid;gap:18px}.g2{grid-template-columns:repeat(2,minmax(0,1fr))}.g3{grid-template-columns:repeat(3,minmax(0,1fr))}.g4{grid-template-columns:repeat(4,minmax(0,1fr))}.g5{grid-template-columns:repeat(5,minmax(0,1fr))}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:24px;box-shadow:0 9px 24px rgba(20,33,61,.055)}.card.soft{background:#fffdf9;box-shadow:none}.teal{background:linear-gradient(180deg,var(--teal2),#fff)}.orange{background:linear-gradient(180deg,var(--orange2),#fff)}.blue{background:linear-gradient(180deg,var(--blue2),#fff)}.purple{background:linear-gradient(180deg,var(--purple2),#fff)}.rose{background:linear-gradient(180deg,var(--rose2),#fff)}.green{background:linear-gradient(180deg,var(--green2),#fff)}
+.badge{display:inline-block;border-radius:999px;padding:5px 10px;font-size:12px;font-weight:900;margin-bottom:12px}.b-teal{background:var(--teal2);color:var(--teal)}.b-orange{background:var(--orange2);color:#c2410c}.b-blue{background:var(--blue2);color:#1d4ed8}.b-purple{background:var(--purple2);color:var(--purple)}.b-rose{background:var(--rose2);color:var(--rose)}.b-green{background:var(--green2);color:var(--green)}
+ul{margin:0;padding-left:20px}li{margin:7px 0}.tight li{margin:4px 0}.quote{border-left:6px solid var(--teal);background:#fff;border-radius:0 var(--radius) var(--radius) 0;padding:20px 24px;font-size:22px;font-weight:900;line-height:1.45;letter-spacing:-.045em;box-shadow:0 9px 24px rgba(20,33,61,.055)}
+table{border-collapse:separate;border-spacing:0;width:100%;border:1px solid var(--line);border-radius:18px;overflow:hidden;background:#fff}th,td{padding:14px 16px;border-bottom:1px solid var(--line);vertical-align:top;text-align:left;font-size:15px}th{background:#f3eee5;font-weight:900;color:#23324b}tr:last-child td{border-bottom:none}.small{font-size:13px;color:var(--muted)}.muted{color:var(--muted)}.big-number{font-size:54px;line-height:1;font-weight:900;letter-spacing:-.06em}.number-label{font-weight:900;margin-top:6px;color:#26374f}.compare{display:grid;grid-template-columns:1fr 1fr;gap:18px}.compare .head{border-radius:18px;padding:18px;background:#14213d;color:white}.compare .head.alt{background:#0f766e}.compare .item{display:grid;grid-template-columns:140px 1fr;gap:12px;border:1px solid var(--line);border-top:0;padding:14px 16px;background:#fff}.compare .item strong{font-size:15px}.compare .item p{margin:0;color:#4b5563;font-size:14px}
+.flow{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-top:14px}.step{position:relative;min-height:132px;border:1px solid var(--line);border-radius:18px;background:#fff;padding:16px}.step:not(:last-child):after{content:"→";position:absolute;right:-18px;top:42%;font-size:26px;color:var(--teal);font-weight:900}.k{font-size:13px;font-weight:900;color:var(--muted);margin-bottom:6px}.v{font-size:17px;font-weight:900;line-height:1.36;letter-spacing:-.03em}.callout{border-radius:var(--radius);padding:26px 28px;background:linear-gradient(135deg,#14213d,#0f766e);color:white;box-shadow:var(--shadow)}.callout p{color:rgba(255,255,255,.88);font-size:17px}.callout strong{color:white}.footer{margin-top:44px;padding-top:20px;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}
+@media(max-width:900px){.g2,.g3,.g4,.g5,.toc,.compare,.flow{grid-template-columns:1fr}.cover{padding:38px 30px}.cover h1{font-size:34px}.subtitle{font-size:18px}.compare .item{grid-template-columns:1fr}.step:not(:last-child):after{content:"↓";right:18px;top:auto;bottom:-25px}}
+@media print{body{background:white}.wrap{max-width:none;padding:16mm}.card,.cover,.callout{box-shadow:none}.toc{display:none}section{break-inside:avoid}a{color:inherit;border:0}}
+</style>
+</head>
+<body><div class="wrap">
+<header class="cover">
+  <div class="eyebrow">보고자료 · 1:1 코칭 서비스 개발 검토 의견 v5</div>
+  <h1>1:1 코칭 서비스 개발 관점에서 본<br>MagicSchool 검토 및 자체개발 전환 제안</h1>
+  <p class="subtitle">윤선생이 만들고자 하는 “제품형 1:1 코칭 경험”의 요구사항을 기준으로, MagicSchool 파일럿 결과와 자체개발 대안을 비교 검토한 의견이다.</p>
+  <div class="meta"><span class="pill">작성일: 2026-06-17</span><span class="pill">검토 관점: 서비스 요구사항 → 파일럿 결과 → 자체개발 전환</span><span class="pill">전제: SR 18권은 일부 예시, 실제 보유 시리즈는 200+</span></div>
+</header>
+<nav class="toc"><a href="#summary">1. 결론</a><a href="#service">2. 서비스 요구사항</a><a href="#compare">3. 대안 비교</a><a href="#gaps">4. 핵심 검토 포인트</a><a href="#roadmap">5. 파일럿 종료</a></nav>
+
+<section id="summary">
+<div class="section-title"><span class="num">1</span><h2>Executive Summary</h2></div>
+<div class="card teal">
+  <span class="badge b-teal">Overall Recommendation</span>
+  <h3>여러 적용 가능성을 검토하고 파일럿을 진행했으나, 현재 단계에서는 MagicSchool 파일럿을 종료하고 자체개발로 전환하는 것이 더 합리적인 선택으로 보인다.</h3>
+  <p class="lead">MagicSchool은 교사용 AI 생산성, 안전한 학교용 AI 환경, Custom Tools 등에서 분명한 장점을 가진 플랫폼이며, 파일럿 과정에서도 빠른 초안 생성과 안전한 학생 AI 환경 측면의 가능성을 확인했다. 다만 윤선생이 개발하려는 서비스는 단순 워크시트 생성이 아니라, 자기주도학습 이후의 1:1 코칭을 제품화하고 학부모가 볼 수 있는 고품질 학습 산출물을 만드는 경험에 가깝다.</p>
+  <p>검토 결과, 핵심 쟁점은 “MagicSchool이 좋은 도구인가”가 아니라 “현재 윤선생이 필요한 핵심 학습 경험을 MagicSchool 기반으로 충분히 구현할 수 있는가”였다. 아쉽게도 초개인화, 교재 규모, 디자인 완성도, 언어 레벨 통제, 학생용 AI 콘텐츠 준비도 측면에서 자사 엔진을 구축하는 편이 전략적으로 더 적합해 보인다.</p>
+</div>
+<div class="grid g3" style="margin-top:18px">
+  <div class="card"><span class="badge b-blue">MagicSchool 적합 영역</span><h3>교사 생산성·초안 생성</h3><p>빠른 수업자료 초안, 교사용 보조도구, 안전한 AI 사용 환경에는 활용 가치가 있다.</p></div>
+  <div class="card"><span class="badge b-orange">윤선생 핵심 요구</span><h3>상품형 1:1 코칭 경험</h3><p>학생별 수준에 맞춘 활동, 브랜드형 디자인, 학부모 가시 결과물, 교사 피드백 루프가 필요하다.</p></div>
+  <div class="card"><span class="badge b-green">권고 방향</span><h3>파일럿 종료 + 자체개발 전환</h3><p>MagicSchool 파일럿은 이번 단계에서 종료하고, 핵심 콘텐츠·디자인·개인화 엔진은 자사 중심으로 설계한다.</p></div>
+</div>
+</section>
+
+<section id="service">
+<div class="section-title"><span class="num">2</span><h2>윤선생이 만들고자 하는 1:1 코칭 서비스의 핵심 요건</h2></div>
+<p class="lead">자사가 필요한 것은 “본문을 넣으면 워크시트가 나오는 도구”가 아니라, 교재·학생 데이터·방문교사 수업·학부모 피드백이 연결되는 학습 경험이다.</p>
+<div class="grid g4">
+  <div class="card blue"><span class="badge b-blue">01</span><h3>교재 기반 Output 전환</h3><p>자기주도학습으로 쌓은 리딩·인풋을 방문교사와 함께 말하기·쓰기·생각하기로 전환해야 한다.</p></div>
+  <div class="card purple"><span class="badge b-purple">02</span><h3>초개인화</h3><p>학생의 레벨, 발화 자신감, 오류 패턴, 이전 산출물, 교사 피드백이 활동에 반영되어야 한다.</p></div>
+  <div class="card orange"><span class="badge b-orange">03</span><h3>제품급 디자인</h3><p>학습 활동 결과물이 학부모 눈에도 전문적이고 예쁘게 보여야 부가 수익형 머티리얼로 작동한다.</p></div>
+  <div class="card teal"><span class="badge b-teal">04</span><h3>대규모 교재 운영</h3><p>SR 18권 수준이 아니라 유사 시리즈 200개 이상을 관리할 수 있는 콘텐츠 구조가 필요하다.</p></div>
+</div>
+<div class="grid g4" style="margin-top:18px">
+  <div class="card green"><span class="badge b-green">05</span><h3>언어 레벨 통제</h3><p>DOK 3~4 사고 질문도 학생이 말할 수 있는 쉬운 영어 프레임 안에서 작동해야 한다.</p></div>
+  <div class="card rose"><span class="badge b-rose">06</span><h3>교사 운영 UX</h3><p>교사가 매번 프롬프트를 조정하는 것이 아니라, 현장에서 바로 사용할 수 있는 결과물이 필요하다.</p></div>
+  <div class="card blue"><span class="badge b-blue">07</span><h3>학부모 피드백</h3><p>오늘 학생이 어떤 표현을 사용했고 어떤 output을 했는지 자연스럽게 보여줄 수 있어야 한다.</p></div>
+  <div class="card purple"><span class="badge b-purple">08</span><h3>학생 AI 콘텐츠 준비도</h3><p>안전한 챗봇 이전에, 학생이 실제로 대화할 본문 기반 콘텐츠와 scaffold가 필요하다.</p></div>
+</div>
+</section>
+
+<section>
+<div class="section-title"><span class="num">3</span><h2>MagicSchool의 장점은 분명하지만, 적용 범위가 다르다</h2></div>
+<div class="grid g2">
+  <div class="card blue">
+    <span class="badge b-blue">Strengths</span><h3>MagicSchool이 잘하는 영역</h3>
+    <ul>
+      <li>교사를 위한 빠른 자료 생성과 수업 준비 보조</li>
+      <li>학교·교육청 단위의 안전한 AI 사용 환경</li>
+      <li>Enterprise 환경에서 Custom Tools, 관리자 통제, 학생용 AI 환경 제공</li>
+      <li>교사가 즉시 사용할 수 있는 텍스트 중심 초안 생산</li>
+    </ul>
+  </div>
+  <div class="card orange">
+    <span class="badge b-orange">Current Fit</span><h3>윤선생 적용 시 달라지는 요구</h3>
+    <ul>
+      <li>자료가 보조물이 아니라 유료 서비스의 핵심 머티리얼이 됨</li>
+      <li>교사 주도 수업이 아니라 1:1 코칭 맥락에서 학생별 활동이 달라져야 함</li>
+      <li>텍스트 초안보다 디자인된 결과물과 학부모 가시성이 중요함</li>
+      <li>전체 교재 자산을 안정적으로 호출·관리하는 백엔드가 필요함</li>
+    </ul>
+  </div>
+</div>
+
+</section>
+
+<section id="compare">
+<div class="section-title"><span class="num">4</span><h2>MagicSchool vs 자체개발: 핵심 요건별 비교</h2></div>
+<table>
+<thead><tr><th>핵심 요건</th><th>MagicSchool 활용 시</th><th>자체개발 시</th><th>판단</th></tr></thead>
+<tbody>
+<tr><td>콘텐츠 규모</td><td>Custom Tool별 입력·관리 구조에 의존. 대규모 시리즈 운영 시 tool 분산 가능성</td><td>전체 교재 DB를 구조화하고 필요한 본문·활동 프레임을 호출</td><td>자체개발 우위</td></tr>
+<tr><td>초개인화</td><td>입력 프롬프트에 따라 일부 수준 조절 가능</td><td>학생 레벨, 이력, 오류 패턴, 교사 피드백을 활동 생성에 반영</td><td>자체개발 우위</td></tr>
+<tr><td>디자인 품질</td><td>텍스트 중심 출력과 기본 워크시트 레이아웃</td><td>브랜드형 HTML/PDF 렌더링, 학부모용 결과물 최적화</td><td>자체개발 필수</td></tr>
+<tr><td>활동 품질</td><td>정교한 프롬프팅으로 개선 가능하나 반복 패턴이 생길 수 있음</td><td>스토리 구조별 activity engine과 검수 체계 운영 가능</td><td>자체 설계 필요</td></tr>
+<tr><td>언어 레벨</td><td>일반적 난이도 조절은 가능</td><td>윤선생 레벨 체계, 문장 프레임, 발화 가능성 기준으로 통제</td><td>자체개발 우위</td></tr>
+<tr><td>학생 AI</td><td>안전한 학생 AI 환경이 장점</td><td>콘텐츠가 준비된 뒤 자사 맥락에 맞는 학생 대화 경험 설계 가능</td><td>콘텐츠 선행 필요</td></tr>
+</tbody>
+</table>
+</section>
+
+<section id="gaps">
+<div class="section-title"><span class="num">5</span><h2>검토 과정에서 특히 중요하게 확인된 포인트</h2></div>
+<div class="grid g2">
+  <div class="card orange">
+    <span class="badge b-orange">Scale & Input</span><h3>대규모 교재 운영 조건</h3>
+    <p>자사가 Enterprise 환경에서 직접 테스트한 결과, Custom Tools가 자체 문서를 활용해 도구를 만들 수 있다는 점은 확인되었다. 다만 실제 운영 조건에서는 파일 입력은 최대 50MB 수준, 텍스트 입력은 7만5천자 수준의 제한이 확인되었다.</p>
+    <p>윤선생이 보유한 교재는 SR 1~18권 수준이 아니라 유사 시리즈가 200개 이상이다. 현재 방식에서는 각 시리즈별로 툴을 만들거나 나누어 관리해야 할 가능성이 있어, 제작·검수·업데이트를 일관되게 운영하기 어렵다.</p>
+  </div>
+  <div class="card purple">
+    <span class="badge b-purple">STEAM 검토 경험</span><h3>주제 생성보다 언어 레벨 통제가 더 중요함</h3>
+    <p>이전에 MagicSchool을 활용해 STEAM 주제 탐구형 활동도 직접 생성·검토해 본 결과, 주제 자체는 흥미롭게 만들 수 있었지만 학생의 영어 레벨 장벽을 넘기 어려웠다.</p>
+    <p>초등 EFL 맥락에서는 활동 아이디어가 좋더라도 학생이 실제로 말할 수 있는 문장 프레임, 어휘 제한, scaffold가 맞지 않으면 수업 작동성이 낮아진다.</p>
+  </div>
+</div>
+<div class="grid g3" style="margin-top:18px">
+  <div class="card rose"><span class="badge b-rose">Design</span><h3>디자인은 수익화의 일부</h3><p>학부모가 보는 결과물은 콘텐츠 품질의 일부다. MagicSchool의 텍스트형 출력만으로는 자사 브랜드형 산출물 경험을 충분히 구현하기에는 보완 과제가 크다.</p></div>
+  <div class="card teal"><span class="badge b-teal">Teacher Workflow</span><h3>교사가 프롬프트를 만지는 구조는 부담</h3><p>방문교사는 학생과 소통해야 한다. 매번 프롬프트를 수정하고 결과물을 다듬는 방식은 현장 운영 부담으로 이어질 수 있다.</p></div>
+  <div class="card blue"><span class="badge b-blue">Student AI</span><h3>챗봇은 콘텐츠가 있을 때 강점화</h3><p>MagicSchool의 안전한 학생 AI 환경은 매력적이지만, 학생이 직접 사용할 본문 기반 대화 콘텐츠가 준비되어야 효과가 난다.</p></div>
+</div>
+</section>
+
+<section>
+<div class="section-title"><span class="num">6</span><h2>왜 “클릭 몇 번으로 워크시트 생성”만으로는 부족한가</h2></div>
+<div class="compare">
+  <div>
+    <div class="head"><h3>워크시트 생성 도구 관점</h3><p class="small" style="color:rgba(255,255,255,.8)">빠르게 생성하고 교사가 보완하는 방식</p></div>
+    <div class="item"><strong>입력</strong><p>본문, 주제, 목표, 간단한 지시</p></div>
+    <div class="item"><strong>출력</strong><p>텍스트형 질문, 표, 빈칸, 교사용 멘트</p></div>
+    <div class="item"><strong>운영</strong><p>교사가 수업 맥락에 맞게 수정·보완</p></div>
+    <div class="item"><strong>가치</strong><p>교사 업무 시간 절감</p></div>
+  </div>
+  <div>
+    <div class="head alt"><h3>윤선생 제품 경험 관점</h3><p class="small" style="color:rgba(255,255,255,.8)">수업·학생·학부모 경험까지 포함하는 방식</p></div>
+    <div class="item"><strong>입력</strong><p>교재 DB, 학생 레벨, 학습 이력, 이전 산출물, 교사 피드백</p></div>
+    <div class="item"><strong>출력</strong><p>브랜드형 활동지, 말하기 산출물, 학부모 피드백, 학습 기록</p></div>
+    <div class="item"><strong>운영</strong><p>방문교사가 바로 사용하고, 수업 후 데이터가 다시 축적</p></div>
+    <div class="item"><strong>가치</strong><p>부가 수익화 가능한 메인 학습 경험</p></div>
+  </div>
+</div>
+</section>
+
+<section id="roadmap">
+<div class="section-title"><span class="num">7</span><h2>권고 방향: MagicSchool 파일럿 종료 및 자체개발 전환</h2></div>
+<div class="callout">
+  <h3>파일럿 종료에 대한 정리</h3>
+  <p><strong>파일럿을 통해 MagicSchool의 빠른 생성 기능과 안전한 학교용 AI 환경은 충분히 확인되었다.</strong> 다만 현재 윤선생이 우선 개발해야 하는 것은 대규모 교재 자산, 학생별 학습 데이터, 브랜드형 디자인, 방문교사 운영 흐름이 결합된 1:1 코칭 서비스다. 따라서 이번 단계에서는 MagicSchool 파일럿을 종료하고, 자체 콘텐츠·디자인·개인화 엔진 구축으로 전환하는 방향이 더 적절해 보인다. 향후 학생용 AI 콘텐츠와 자사 데이터 구조가 충분히 정리된 뒤, 필요한 영역이 생기면 별도 협력 가능성을 다시 논의할 수 있다.</p>
+</div>
+<div class="flow">
+  <div class="step"><div class="k">Phase 1</div><div class="v">교재 DB 및 스토리 구조 태깅</div></div>
+  <div class="step"><div class="k">Phase 2</div><div class="v">활동 프레임·언어 scaffold 설계</div></div>
+  <div class="step"><div class="k">Phase 3</div><div class="v">브랜드형 HTML/PDF 렌더러 구축</div></div>
+  <div class="step"><div class="k">Phase 4</div><div class="v">학생 모델·교사 피드백 연동</div></div>
+  <div class="step"><div class="k">Phase 5</div><div class="v">학생 AI 대화 콘텐츠 자체 설계</div></div>
+</div>
+</section>
+
+<section>
+<div class="section-title"><span class="num">8</span><h2>MagicSchool 파일럿 종료 및 후속 관계 설정</h2></div>
+<table>
+<thead><tr><th>옵션</th><th>내용</th><th>장점</th><th>검토 의견</th></tr></thead>
+<tbody>
+<tr><td>전면 제휴</td><td>MagicSchool을 주요 생성·운영 플랫폼으로 채택</td><td>도입 속도, 안정적 학교용 AI 환경</td><td>현재 제품 요구사항과는 우선순위가 달라 이번 단계에서는 추진하지 않는 것이 적절</td></tr>
+<tr><td>파일럿 종료</td><td>기존 Custom Tool 및 STEAM 활동 검토 경험을 바탕으로 현재 단계의 PoC를 마무리</td><td>검토 결과를 내부 제품 설계에 반영하고 의사결정을 명확화</td><td>이번 보고서의 권고안</td></tr>
+<tr><td>자체개발 전환</td><td>교재 DB·개인화·디자인 렌더링을 자사 엔진으로 구축</td><td>콘텐츠 품질과 제품 경험 통제 가능</td><td>파일럿 종료 이후의 실행 방향</td></tr>
+<tr><td>향후 별도 재협의</td><td>자사 콘텐츠 엔진과 학생 AI 콘텐츠가 준비된 이후, 필요 시 안전 AI/교사 생산성 영역을 별도 안건으로 검토</td><td>현재 결론은 명확히 하되 향후 협력 가능성은 열어둠</td><td>우호적 관계 유지에 적합</td></tr>
+</tbody>
+</table>
+</section>
+
+<div class="footer">Prepared for internal discussion · 윤선생/퍼펙트케어 1:1 코칭 서비스 개발 검토</div>
+</div></body></html>
